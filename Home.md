@@ -9,11 +9,11 @@ I am a business owner, and I want to know how people feel about my company.
 
 I am a tourist, and I want to know what places to visit on my vacation.
 
-I am 
+
 
 ### Minimum Valuable Product (MVP)
 
-The MVP is being able to pull posts about the topic being searched for, and determining how the person who made the post feels about that topic.
+The MVP is pulling posts about the topic being searched for, and determining how the person who made the post feels about that topic.
 
 ### MVP User Story
 I am a business owner, and I want to know how people feel about my company.
