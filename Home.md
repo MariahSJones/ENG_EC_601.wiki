@@ -2,12 +2,14 @@
 
 
 ### Product Mission
-The purpose of this project is to build a social media analyzer that determines whether posts on a social media platform are being created by people or bots, and if they are being created by people how do those people feel about the subject thy are posting about.
+The purpose of this project is to build a social media analyzer that determines how people feel about the subject they are posting about on a social media platform, and whether or not the posts are being made by people or bots.
 
 ### User Stories
 I am a business owner, and I want to know how people feel about my company.
 
 I am a tourist, and I want to know what places to visit on my vacation.
+
+I am 
 
 ### Minimum Valuable Product (MVP)
 
