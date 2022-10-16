@@ -9,7 +9,9 @@ I am a business owner, and I want to know how people feel about my company.
 
 I am a tourist, and I want to know what places to visit on my vacation.
 
-I am an influencer, and I want to know if the people saying mean things about me are bots or not.
+I am an influencer, and I want to know if the people saying nice or mean things about me.
+
+I am a researcher, and I want to collect a lot of data quickly about how people feel about various subjects.
 
 ### Minimum Valuable Product (MVP)
 
