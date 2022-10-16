@@ -18,4 +18,4 @@ I am a researcher, and I want to collect a lot of data quickly about how people 
 The MVP is pulling posts about the topic being searched for, and determining how the person who made the post feels about that topic.
 
 ### MVP User Story
-I am a business owner, and I want to know how people feel about my company.
+I am a tourist, and I want to know how people feel about a city.
