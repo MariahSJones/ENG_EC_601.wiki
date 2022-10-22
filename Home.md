@@ -1300,9 +1300,11 @@ Language of the text: en
 
 ### `analyzer_nlp.py`
 
-This program searches through tweets for up to the past 7 days for a specified number of results about a particular hashtag, and returns sentiment scores for them. For this example I chose #Salem, a date/time range of 2022-10-10T00:00:00Z to 2022-10-16T00:00:00Z, and a maximum of 10 results. When the program is run it firsts checks to see if the file exists and is readable, and alerts the user if it is or not. In this case it was, so it says "The file exists, and is readable!" before running through the program.
+This program searches through tweets for up to the past 7 days for a specified number of results about a particular hashtag, and returns sentiment scores for them. For this example I chose #Salem, a date/time range of 2022-10-16T00:00:00Z to 2022-10-22T00:00:00Z, and a maximum of 10 results. When the program is run it firsts checks to see if the file exists and is readable, and alerts the user if it is or not. In this case it was, so it says "The file exists, and is readable!" before running through the program.
 
-The analyzer uses some of the APIs in phase 1 of the project, most notably the hashtags.py for the ability to search by hashtag, and the movie_nlp for analyzing the sentiment of the tweets.
+The analyzer uses some of the APIs in phase 1 of the project, most notably the hashtags.py for the ability to search by hashtag, and the movie_nlp for analyzing the sentiment of the tweets. 
+
+This code meets the MVP in that a user is able to search for hashtags of a city's name (in this case Salem) and see a number of recent tweets and how people felt about the topic with that hashtag. This project also provides a partial solution to the other user stories, in that a business owner could search for tweets that have his business name as a hashtag, or an influencer can search for tweets with her handle as a hashtag.
 
 ```
 $ python Phase2/analyzer.py
