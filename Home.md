@@ -1694,8 +1694,3 @@ when combined into a single block of text, the final sentiment score is `0.4`, w
 
 As discussed at https://cloud.google.com/natural-language/docs/basics#interpreting_sentiment_analysis_values, "clearly positive" would be a positive score and high magnitude, "clearly negative" is a negative score, and high magnitude, while "neutral" is a score near zero, with a near-zero magnitude, and "mixed" is a score near zero, with a high magnitude.
 
-
-```
-
-
----
