@@ -1299,9 +1299,6 @@ Language of the text: en
 ## Phase 2
 
 ```
-## Phase 2
-
-```
 conda create -n phase2 python==3.8
 conda activate phase2
 pip install -r ../requirements.txt
